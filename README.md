@@ -32,42 +32,42 @@ The image is rendered live from the keyless endpoint, so it follows the central 
 
 <!-- daily-table:start -->
 <details>
-<summary>Table as text: published 2026-12-17 by Magyar Nemzeti Bank — 32 rates. Updated 2026-12-17.</summary>
+<summary>Table as text: published 2026-12-18 by Magyar Nemzeti Bank — 32 rates. Updated 2026-12-18.</summary>
 
 | Base | Quote | Type | Rate |
 | --- | --- | --- | ---: |
-| AUD | HUF | reference | 219.61 |
-| BRL | HUF | reference | 59.45 |
-| CAD | HUF | reference | 236.75 |
-| CHF | HUF | reference | 393.76 |
-| CNY | HUF | reference | 51.01 |
-| CZK | HUF | reference | 14.95 |
-| DKK | HUF | reference | 48.98 |
-| EUR | HUF | reference | 366.2 |
-| GBP | HUF | reference | 437.44 |
-| HKD | HUF | reference | 43.68 |
-| IDR | HUF | reference | 0.0186 |
-| ILS | HUF | reference | 101.81 |
-| INR | HUF | reference | 3.71 |
-| ISK | HUF | reference | 2.69 |
-| JPY | HUF | reference | 2.1126 |
-| KRW | HUF | reference | 0.2542 |
-| MXN | HUF | reference | 17.21 |
-| MYR | HUF | reference | 81.81 |
-| NOK | HUF | reference | 33.99 |
-| NZD | HUF | reference | 182.01 |
-| PHP | HUF | reference | 5.33 |
-| PLN | HUF | reference | 82.29 |
-| RON | HUF | reference | 68.47 |
+| AUD | HUF | reference | 220.71 |
+| BRL | HUF | reference | 60.21 |
+| CAD | HUF | reference | 236.34 |
+| CHF | HUF | reference | 393.56 |
+| CNY | HUF | reference | 50.89 |
+| CZK | HUF | reference | 14.94 |
+| DKK | HUF | reference | 48.95 |
+| EUR | HUF | reference | 365.98 |
+| GBP | HUF | reference | 436.54 |
+| HKD | HUF | reference | 43.55 |
+| IDR | HUF | reference | 0.0185 |
+| ILS | HUF | reference | 102.8 |
+| INR | HUF | reference | 3.7 |
+| ISK | HUF | reference | 2.68 |
+| JPY | HUF | reference | 2.1127 |
+| KRW | HUF | reference | 0.2533 |
+| MXN | HUF | reference | 17.12 |
+| MYR | HUF | reference | 81.51 |
+| NOK | HUF | reference | 34.12 |
+| NZD | HUF | reference | 182.77 |
+| PHP | HUF | reference | 5.31 |
+| PLN | HUF | reference | 82.3 |
+| RON | HUF | reference | 68.42 |
 | RSD | HUF | reference | 3.11 |
-| RUB | HUF | reference | 4.1 |
-| SEK | HUF | reference | 32.32 |
-| SGD | HUF | reference | 262.61 |
-| THB | HUF | reference | 10.05 |
-| TRY | HUF | reference | 6.67 |
-| UAH | HUF | reference | 7.55 |
-| USD | HUF | reference | 342.18 |
-| ZAR | HUF | reference | 19.37 |
+| RUB | HUF | reference | 4.11 |
+| SEK | HUF | reference | 32.4 |
+| SGD | HUF | reference | 262.14 |
+| THB | HUF | reference | 9.98 |
+| TRY | HUF | reference | 6.64 |
+| UAH | HUF | reference | 7.54 |
+| USD | HUF | reference | 341.18 |
+| ZAR | HUF | reference | 19.27 |
 
 </details>
 
